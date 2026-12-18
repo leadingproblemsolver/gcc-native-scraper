@@ -1,0 +1,3152 @@
+{
+  "ChIJiWIJ5rbFRT4RCI5uYipf_ks": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJWTggn8vFRT4RyMxCrioknsk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJf6oic1LFRT4RpitALpNivyc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJM5t50UXbRT4Rov_gyQm0pjA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJGeckpJnFRT4RQIRwVZiktT0": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJE7D8irbFRT4R3YPjOXD1J58": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJUZPL-rvERT4RPJAzrln9P3c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ_Rwr-aPFRT4R5Nwf30IThLc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJAW-aEbXaRT4RQZ81a84hMq0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJG-4-xKHFRT4RDqhGy8YGUzk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJHwpR7YTFRT4RF-iOsI5z2cI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJG90uo0PFRT4RMdeHjl521uA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJH1f2n5fFRT4R9U6prpfp78Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJNxvmQdLbRT4RapstN1eyTcg": {
+    "acc_restroom": true
+  },
+  "ChIJAVmkeg3FRT4Rmvjwo_DuRoI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJu9Aqx6_FRT4RnDKj5O6_Wzc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJc3Aoph_FRT4RCo9_TvsrTf8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJdaeOehfFRT4RBm6C9yJEbKo": {
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJaVFhLuDbRT4RqjmdyZSxNec": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ7RxJn6jFRT4ReLi7WhiKrsM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJL6fOrLnFRT4RC1pxsEu5p5A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJNbUt_HfFRT4RDX48GXZw8-A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ176SGhnFRT4RfzybELlNuI0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJZe1gwwPFRT4RJRxd3KVZUrY": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJvZjxy63FRT4Rb8rQr--57B4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXbkTfb_ERT4R5jRtNiq14RA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ60HaiXvFRT4R8iC5QFBBPY0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJBz7VMNjFRT4R2cEgjhyhP4A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJcWyguoDFRT4RDmCbQ9YMLMU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJAQAAAMHERT4RiwjmdB9kvRo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJSz_K5LvERT4RaK55cWWZbiQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ45H7WnrFRT4R69_eKUUTtmE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJm60c8GvFRT4Ry1f9Av1Ty7w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJA-2vnIjFRT4RhVGLn0Z4OU8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJxTi-9xfFRT4RG47F_Tfjrso": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ0Te4_j7FRT4Rb6hXT1PbpO0": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ3QTy8fLFRT4RDdLC5xbzj-4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJCz-fZz7FRT4RZGAhbElAQdY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJBczExf_FRT4RObVGrodcyJE": {
+    "acc_restroom": true
+  },
+  "ChIJdemeFwDFRT4RoDVny1jDUWg": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJlyk8Hz_FRT4R7gHdBh4OC1I": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ0_syC3HFRT4RIHBywTidUd0": {
+    "acc_restroom": true
+  },
+  "ChIJKVwBP8PFRT4RkmLGV8mCWGE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJHfRUFT_FRT4R0ZNR60Nrdvg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJmSGwLzzFRT4R0lD7ZT33TIA": {
+    "acc_seating": true
+  },
+  "ChIJnZkWcAjFRT4RtANvE_7saXI": {
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJRxzGJz_FRT4RXV2Fpb-494U": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJP9Ov5WrFRT4RIwYs2wHxYbs": {
+    "acc_restroom": true
+  },
+  "ChIJ688htvTFRT4RSXIPHzBFLP8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJZYnPjOrFRT4R7NnCwVZ9OKA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXZuTqj_FRT4RABnJEpwGzgk": {
+    "acc_restroom": true
+  },
+  "ChIJryYNPIzDRT4REKMRE1laELc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJi5sy6BfDRT4RKslEyfEurLw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJSU_dpwvnRT4RJyaEkR_3ztE": {
+    "acc_parking": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJK2amDm7DRT4RIWxpXCRVYGE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJy3cpNdfCRT4RzcDW8P17cgU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJscTDII3DRT4ReobBqcj5osQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJc07wVonDRT4Ry2pCOhAFlLE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJs0ITV-fDRT4RZ-W3WReqQwI": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJgdbBPI3DRT4RvmlJeqDuAi8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJWxjp51rDRT4RiikWd2ll_bs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ-aev2bbFRT4RakuJFZUwcWk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ-7xl5M7DRT4R0CfWqxH3_6Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJR8AZ3xPDRT4RTwYDk3TOFPs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJJUDfN2vnRT4RRsmwWpEPSaY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJjfpdj1fDRT4R_mciIoDtmTU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJibHWXOrDRT4R_-XxyaDX1DU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJQb6gSD3nRT4RPJPS4D6gWmU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJDaS_baPnRT4RtoEYtoB81-A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJF13wav3bRT4RiOJ9HxG5xuQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJSR-Ai5DbRT4RfvNo5D9C1lM": {
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJvz0Kb87aRT4RwafLPhPyFwA": {
+    "acc_restroom": true
+  },
+  "ChIJY6vrXQDbRT4Rnek4OM_u27A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJr4DtWGzDRT4Rq9eA1zcHnK8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ-Xl5hg3DRT4RMdixWTtUmCQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJF7e_q47DRT4RvNjWt6GgiGM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJDyoYxabDRT4RExRCca3g_3o": {
+    "acc_seating": true
+  },
+  "ChIJZbZg1qfDRT4RJWfdjeMWtPI": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJMReGdjrDRT4Rmd-COTYH4_c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJTfc0eJj5RT4RVmEGaCfuPYQ": {
+    "acc_parking": true,
+    "acc_seating": true
+  },
+  "ChIJsT62fF3DRT4R_l2R2PDc110": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJn3i9SKPDRT4R1UJ3Ro1s1D8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJdT9jtaPDRT4RF4Xz2gxLG-c": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJC50FVCbDRT4Rmjgo91I5yAQ": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJiZ0uXmvDRT4RmKANIxtgS1w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJJZNoUK_DRT4RmJKY2hLvqGY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJlQWaTkPDRT4R4gPSvuOCdk4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJES7DidTDRT4R-UPKFNsqkuo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJqRLhOhTDRT4RFWyKN4Ihb3Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJpd9Aqu_DRT4RoZmOh7kCYw4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJhxpyRc3DRT4RkoTgXFpO86U": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJRQTgQl7nRT4RLEcYnSPqov4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJEyHeoCbnRT4R1eadVhCR_pM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJM23hzNXDRT4R3V2_bPQCa0w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJSyVjAGfDRT4RGTdO22KnZ_I": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJr0GGikndRT4RQFZmic9N6MU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJbXcPRPfnRT4RUF-ktsz5UGo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل،",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJoz3dr4HpRT4R2tpP5NZ2ijQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ0aOzocLDRT4RCBzFzR7GY6o": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJGVBFZlXDRT4R01ZPupAiLMk": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJDTwu7fnDRT4RMzkPk-EWV9M": {
+    "acc_parking": true,
+    "acc_seating": true
+  },
+  "ChIJ-4IGOM7DRT4RXIooNbnNKJI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJZTpPFZfnRT4RRgVGMC4XLPI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJyz2qnIrDRT4RqBevY0MEBcg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJdbBxwVfDRT4RhtI7ouLLvTo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ-ZoVJRHDRT4R6X2Cgnr97C0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJEZmoAQDDRT4RWfB7bNs10O0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJp4FSRHXDRT4RIFtCIq3kH0Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJqaft3o7DRT4RIKbqZTSr_Kk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJzyGrrY7FRT4RwJy_gQv6Bn0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJH7UrcxbFRT4RIjeuRtTikS8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJnSntZzzFRT4RNs44RMpU8RQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJxQwTVu3FRT4RXJhY6J79o48": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJRdslUZLFRT4RbhiDz-_oAXk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJQ2BbtyfbRT4R5W1UT7yzp9g": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJYfPKMkPFRT4RuegEhgSXw5E": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJs1BTexDFRT4RpL8P0_oShcI": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJS3zfwXXPRT4Rp66Ivd2x0bM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJjeatIavFRT4ReQQY2CYqzF4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJd8nwlH3FRT4R355evLdjP7E": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJbdNfJ57FRT4R1b5cpJX-u5g": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJWWwe5XzFRT4Ruqwlyg0DG3g": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ6f-yJ7vFRT4RQNDVwW_r8uw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJI_PE-zvdRT4RAlAn7Kgo2VY": {
+    "acc_parking": true
+  },
+  "ChIJoRy4f7_ERT4R1A-Oaa7vLFI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJMXOPfb_ERT4R7fy1hQexQFo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJr0Ur88nERT4RmdUYJMhkRt4": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ241OjVDFRT4RLf787zf9_eA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJbZ8WwbPFRT4Rkrtps8BWimY": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJQcqHNhLFRT4ROnE1TU-IgPc": {
+    "acc_seating": true
+  },
+  "ChIJwbY07xPFRT4R1urrpoKAcM8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJkatPFMTFRT4RVktO9ZzKhPQ": {
+    "acc_restroom": true
+  },
+  "ChIJD1C6AC7FRT4RFH9DWmgZzfg": {
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJxy5IEuvERT4RR6GzwMh2HyQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJhcjTlczFRT4RFaExJX7CuWo": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ9bUf3z7FRT4Ro32pWHt_uNE": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJi74wLzzFRT4R_fz9ToYeFSU": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJhQGHlz7FRT4RfEdxjsrsTCI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJT_YWLDzFRT4Rnv3K-_XugQQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJDSM0GQDFRT4RkZum4lkk2Y8": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJ-4UQ3z7FRT4RrTeqwYuzqP4": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ6ZVA2D7FRT4REWbkq8RDMeU": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJidHz2D7FRT4RKYgMVB1L1_M": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJc5sgZ_fFRT4RHp98QA-nZbg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJxcv8KDzFRT4R4UD23GYv78c": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJZffBh6vFRT4RADEjEoV-Gms": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ3T3OSjLFRT4RG7dFLBHRyB0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ4aa2E7LFRT4RLnv1DHC_0JE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ8VVC3GDFRT4RBRcmINAWyWk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ2XoiALnERT4RRTJLGeYFCFU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJV9ydb7HFRT4RbSFXeDm3QeY": {
+    "derived_fields": [
+      "serves_vegetarian"
+    ]
+  },
+  "ChIJ8-ERWPTFRT4Rd42tIV3V4bo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJQY2y44DPRT4RDnhwD--RSZY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJDwwBjgbFRT4RCt360DytzlI": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJ_8JZI6rbRT4ReRq9OjyhIak": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJmZalpyTbRT4RMRePgYHRBWQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJyXXuMJjDRT4R4ZzKee5n-no": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJjSWZatTDRT4ReFIVRIXUWwk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJbWt_KWHDRT4RQaqkkDVIOro": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJG9JD8xDDRT4R61w8eHB8jOE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJJ_lhhXTDRT4R_sNjSYTaUYw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJSTkwEXDDRT4RfPgcV-Wn0tk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJj9ie4wrDRT4RBaPGTDcBIXw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ_Rg4PWbDRT4RQ7cfKw3xpB0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ-f__T3PDRT4RCvpRvjNJygU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJC5iAotrDRT4Rrbi7NYJ036s": {
+    "acc_seating": true
+  },
+  "ChIJ0RwRsAzDRT4Rt_-YjEkrSFs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJk5L7hxrDRT4RsLBKZSx9AD0": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJP-0I9EnbRT4RkPwHgF0j3MQ": {
+    "acc_parking": true
+  },
+  "ChIJeWIAx77bRT4Rx_A6cg48IDY": {
+    "acc_parking": true
+  },
+  "ChIJV0stLKDbRT4RS81_7ANJ2VQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJUREiQCzbRT4RJMamSM-E8zw": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJMYNUlOraRT4R0eKqyTJVGwQ": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJn7Ra2QzLRT4RRCAiC86QbTM": {
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJbbCijJDLRT4RYcziMZWcHyo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJiysGNgDLRT4RXhEvTKaT0SU": {
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJtduTMJ3LRT4Rb71LolD88JY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJd4DZv5TNRT4RrhTulU39tvE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJg6rdGCPLRT4RVInHfYBHGCI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJm_oeWgDLRT4RtpjdiMupKnk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJhQsiyYvLRT4RE_3vVSqEpBo": {
+    "acc_restroom": true
+  },
+  "ChIJ538HfwDLRT4RYPukOL-Fjr0": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJkSoKSofLRT4R-N4Sjg-RSBc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJG5eEYLDLRT4R85hnTmHuDeE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJvx788zXLRT4Rqcid4FwO8YM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJjRswmZzLRT4RP7tdKhSwglg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJRdw-Z_XLRT4RiAuwPjCsbqg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJqyvEa9PFRT4RRgUEJg7rEzA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJYfxXYcDFRT4R-5Z8kIt-NWA": {
+    "acc_seating": true
+  },
+  "ChIJtwE4DtbFRT4R_qN_9gBlokI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJSakVUmHFRT4RVjbY_yAj_Wk": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJN5sSrgrbRT4RvxyMHNoeuMk": {
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "الريان",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJySjDSlzZRT4Rl-_6eotrQdI": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJawcMBmjZRT4RmdsD7tCPWyU": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJETeTsn_fRT4R_ZQhGngtlWI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJg9q_nsXbRT4Rzl2HPw46Pl4": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJYVaOiNj5RT4ROscqvhIDux4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJlZUoEcL5RT4RmwQg2XIQFxM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJCYS30zT5RT4R1rLpt_gf8uw": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ5zteyMb5RT4RvbwHKSrbeRk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJa0iRqPP5RT4RXBK9nCME0Zg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJRVv-9cD3RT4RZdsBvHf1Kwc": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJMwcLY1P5RT4RH--_2Jp-pzU": {
+    "acc_restroom": true,
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJn3eJt8f5RT4R_m36dAuVaO0": {
+    "acc_restroom": true,
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJJ7Bbt8f5RT4Rf8ZBizzAL64": {
+    "acc_restroom": true
+  },
+  "ChIJty4dlUr5RT4RC_xfr1tio7Q": {
+    "acc_parking": true
+  },
+  "ChIJYbMwcKD5RT4RVALoM338s34": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ38P2qmTcRT4RjxA9n5et_1w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJzZ8DmP7bRT4R3BgRqAsA9Lc": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJS4TJXAHdRT4RWf3tSfSDY54": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJn-pu1YrdRT4R_Q5yXErid_k": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJo7abLs_bRT4R1H5fcUAdVaE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXWWRvkjbRT4R7NhQC-TDPKI": {
+    "derived_fields": [
+      "serves_dessert"
+    ]
+  },
+  "ChIJI6cLjzvaRT4RKBN-L1ofgHg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJn98YvSTaRT4RwUXHqAMe7-w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJW6sIlq7bRT4RYtlhCVITRxc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJLS2f3zzaRT4RDaSmje2q4V8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJC9BR-xzLRT4R3n7AUcL-kK8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJV1SjrFjLRT4RTJRo7PV_2ls": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJdy4LxJzLRT4R62bKuPLWN8w": {
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJHXc-8lfNRT4REuQr63tWEzI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ7Ta-NULLRT4RowplXehIl6g": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJ3Zujv5zLRT4RpEV_SmTE6bE": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJx3hiN53LRT4R1MaB_hsrNGw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJj4GodnjLRT4R080IbwwbSc0": {
+    "acc_restroom": true
+  },
+  "ChIJl6dGn5_LRT4RiaTOWB5KWo0": {
+    "acc_restroom": true
+  },
+  "ChIJ01f65XDFRT4RWxPfwuqEK3Q": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJNbRZ39LZRT4RkAGfCp3f79s": {
+    "acc_restroom": true
+  },
+  "ChIJk2wmSbzZRT4RGVFNayIZpg8": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJqxKa6fDZRT4RFHvJ5BLcEfg": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJZyc91enZRT4R1vq0LqiGoOc": {
+    "acc_restroom": true
+  },
+  "ChIJp9FQ3qveRT4R_1ChJqSVGDQ": {
+    "addr_area_original": "الريان",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJwzbVjjz5RT4RmIUhAiSUFts": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJ24ysBwD5RT4RMb0xUEqIaw0": {
+    "acc_parking": true,
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJMTPXjUz5RT4R6KBxNqbaVnM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJ5fByfyL5RT4Rx2hgCUUEDJo": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJQZnCYbv5RT4RTMFq9SxJMt4": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJrezBKpD5RT4RQvvOf4o5zAU": {
+    "acc_parking": true,
+    "acc_seating": true,
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJxSNYv8v5RT4RTfH5V30m0NU": {
+    "acc_seating": true,
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJFRzQdvT5RT4Rz83HVosDNjo": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJVRC__wv5RT4R2h2wwiAS7Rw": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJkYzHZm_5RT4RUtvkwYveOXg": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJE7l8cVr5RT4RB6pICo-9qHc": {
+    "acc_restroom": true
+  },
+  "ChIJ1dsBEk3FRT4Rj9OEqHhH6uU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJna5PR2LFRT4RpCFj9kebJH8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJKWaSJ0zfRT4RyFbhXY1um9k": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJr0zAk3bPRT4Rl03FXMSH6S8": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJZ4tib3nPRT4Rig8x0tXFoaE": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJWbQqQGrFRT4RpdmcNOP6J7Q": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJJdDuFZrFRT4RQzcjq7uGuQ0": {
+    "acc_parking": true,
+    "acc_seating": true
+  },
+  "ChIJQVqjqQPRRT4RYkA6_tgC71A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ1VJ3E3HPRT4R2gqJOKY7XJ0": {
+    "derived_fields": [
+      "serves_dessert"
+    ]
+  },
+  "ChIJk0xMJgDPRT4RjFJL9RKMaNc": {
+    "derived_fields": [
+      "serves_dessert"
+    ]
+  },
+  "ChIJ7TdQVhHQRT4ReB4uIIwkyjY": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJd5DtU2TRRT4RtCUPRQsx4to": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJXfgQWnLPRT4Rfitoo0ObLQE": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJnXmc-9zPRT4RXwVt_4LYw2w": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJv2c8Q27PRT4RuviirWOfzTc": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJ5UZcTn3ZRT4ROzECGX9lVgM": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJBfMNAGnQRT4R-N8opGneOjA": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJySCLBu7nRT4RKmpLoqZgBj4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJSX6Z_JnnRT4RHvaQi-yDSDk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJXUlyv4fjRT4RQ45APfdR4ow": {
+    "acc_restroom": true
+  },
+  "ChIJPwuomvvnRT4RAA2s40vGWU4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJm0gZONXdRT4RNcBByVNyOS4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJmRxQVI3hRT4Rx5cWs1-MvQ4": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJiTg3seTdRT4Rhky1boersa8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ2fDvJfPdRT4RONtoiDP451E": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJB4SQ4w_hRT4RifLfj3klcoo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJWdWKwPrdRT4ReiWr8SvseTQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ6xgct0p3Rj4RH-dDpEzz570": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJHcUmuuHgRT4RViU37u0SQJA": {
+    "acc_restroom": true,
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJMZdm3_3ZRT4R13TRJIdxpgY": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJ5ahAcw3ZRT4RO819MrnC0tY": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJX5PW5tLZRT4R5Tk4_tU-YHw": {
+    "derived_fields": [
+      "delivery"
+    ]
+  },
+  "ChIJm3TXkSTaRT4RJ4QN4rm-fwc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJCew4qvnbRT4Rhs6N8V4eMic": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJA0CfxarbRT4RSual2gAQJwI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJPyx6FvvbRT4RrSBNdwHA_wc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJC1cqDu_dRT4RZhFpB2Egqx4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJNQVJg8ndRT4R8DN5Bm9auSc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJq9eR27fgRT4RSbtzVDySnVk": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJAxBJlBHhRT4R5X6_BHc-T1M": {
+    "acc_entrance": true,
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJvx4JQjvhRT4Rpchfo2KGXCo": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJJ40xLwDhRT4RWabWpAKs95M": {
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJTc890TbhRT4R3BZU-hccTT8": {
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJJSHWnk_hRT4RQnFVRMzGV_c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJDagpkEHhRT4RWj2gux20IoY": {
+    "acc_restroom": true
+  },
+  "ChIJMXQUVADhRT4RnHLdRQ99fAc": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ-ewLQjHhRT4Ran33HeusCsQ": {
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ74psgTTiRT4R2_gwwmuJsFU": {
+    "acc_restroom": true
+  },
+  "ChIJNQ0AbqnpRT4RE06NaRPwPhs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ0WDiKVzpRT4R9qNzhqo-AR0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ8djfkNPnRT4RnF2loxbF3xE": {
+    "acc_restroom": true
+  },
+  "ChIJ_8X3pSDDRT4RN1BxcZWbVFY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJjc18LwHDRT4RLV5U4qDGFHk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJv05lFAPDRT4ReqTyD8g_HRE": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "كتارا",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJsSkGD8TDRT4RpgwnjaeAs7s": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJN5fkPUbDRT4Rw1f1V2zh1hw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ9wQ8ff_bRT4R36MheEwJALY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJzfp1CpDaRT4R7-I_Q9t7VSw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJqeNDmkTbRT4RKpBbZ3jzedc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJO9Dbs0LbRT4R8E6n9yimD3Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ7ddNWjvaRT4RCoYsLLFkByg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJKf-YrT3aRT4RZLGA6PF4da0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ-6xGHwDbRT4RG2Nqxcgdl50": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJCx43ijzaRT4RYusDlRpUUxM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJQ3EmsufbRT4RZizgBhUOdac": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJv4T2G4HbRT4RUeSMSgz8dfc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ7zzgnHvbRT4R7DakTz3chYU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJEZVYwavbRT4RtTFpbzz7Qck": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ05bYhTzaRT4RSH0YsDj4meQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJxRlEhzzaRT4Raf8TOvcU7x8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJQVJHYDvaRT4RYTYK7EEaLAI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ5cs5gjzaRT4R_BbDiqtwuKQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJS7D6YPvdRT4R-agyrvxYxH8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJme50pbHfRT4Rs1_GsC9oEqo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJSy0JJ-vDRT4RefA6EXcT-Y4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ69HvYgvDRT4RAquYQ0DMXyE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJk9LhXK_DRT4Rj1mLtgySY_Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJM_YBLw7DRT4RFidNuve_C7o": {
+    "acc_parking": true
+  },
+  "ChIJ7cq2Lj_DRT4Rcz0MwBXwzKc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJJ8CGw9jDRT4RqrvNNgrHuiM": {
+    "derived_fields": [
+      "serves_dessert"
+    ]
+  },
+  "ChIJo0gOzGLDRT4RrpZvkvLeWho": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJWZlpdoDMRT4RLC6-1NIgm44": {
+    "acc_restroom": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJdY2YE1oxRD4R7ZtuE1qLF3Q": {
+    "acc_parking": true
+  },
+  "ChIJvxgJUVTDRT4RERgov9Ce9jw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJHwm_jj7FRT4RkbffFhGMW5Y": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJIU1Df7vFRT4RU-38cG1SJD4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ18cIsIjDRT4RtOlWgel7JAg": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJV_nOvLjnRT4R2_hJ3b-BhhE": {
+    "derived_fields": [
+      "serves_dessert",
+      "name_ar"
+    ]
+  },
+  "ChIJwTT6BqvgRT4RzRDelbidRzg": {
+    "acc_restroom": true,
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJkw80QOLFRT4RyUlgSHg-DQY": {
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJO8cs2rPFRT4RfHyj0rKOu4M": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJkeTohsL5RT4RCYInW93KQyQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJC4_4vZzLRT4Ra9TNEDoLr3c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJY46EBdT5RT4Ry55Pr-zjfx8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJgebrjLjaRT4ROwxcvn6xiGM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJJSUvMtXHRT4RceZS73VqDA4": {
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJy2KzmZzLRT4RsqspaWYKjKE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJySyX9bLhRT4RnJSO96iTabY": {
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJIbn7VangRT4RrNUIOf9WtCs": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJczQ_QLTDRT4Ruhw1hzsaRHQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJD8S23t7jRT4RmNrLKW-BSuI": {
+    "acc_restroom": true,
+    "addr_area_original": "أم صلال عل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJI1KoMic7RD4RKESOHHzFUyU": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJXdu1Hv7DRT4RFwaKNIfZ8io": {
+    "acc_restroom": true
+  },
+  "ChIJDxo3qK7FRT4R8u0_w4wZ3Ok": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJQe36dLPDRT4RiF0J8jJN9EU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJT_mtC7jERT4R-ksTeaaziYY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJfYnu3bjERT4RFu70sahXVOM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ5f8PDzzFRT4RNbOC3H1fJ3o": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJUXgQR9LnRT4R0uo9YQnYSd8": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJh-HEO2DFRT4RzQBkxIiapBM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJv5VUBonbRT4ROKREXcIIPYM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJX5vQ783FRT4RjIU9xDhcXeg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ2zNf0gPFRT4Rwr0gTc0d8qg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJv45UWHrFRT4RKaXpWZC6Fgs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJezoUYGLnRT4R6cZEJTWchRU": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJsf-0gijFRT4R2B_IiE64FHg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJOSsy1zfFRT4RI7LHUuzdkKk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ2cOrh6nDRT4RtYCIskvxzj4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJH3FfNszFRT4RKqGK92woE5c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJL5ArVFvFRT4RiB2BIWyJNt8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJA7X7CMfnRT4ROSpvU5Apiu8": {
+    "acc_parking": true
+  },
+  "ChIJ0TNt-AnDRT4Rp1kfVJFiMmw": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJtYpm-I7FRT4RBqCo2KaCOBE": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJve2TzAgtRD4RlF3YZ_LD68k": {
+    "acc_restroom": true
+  },
+  "ChIJcVQ321bLRT4Riy8I6Jujf7w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJL3ulyqfDRT4Rj2yJ1-HbRAM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ27bNpd3hRT4RSZsq4nFHkfI": {
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJeaHwCjnFRT4R32knNvj4xQk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJAfnSCgDdRT4RgaswiJWshWA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJF4dJpLvFRT4RtWfZfNRyZDU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJb-ENFQDNRT4RTYpDu3qA8II": {
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJezKIoxPFRT4R6i01lxRvAko": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJQxZjj-jbRT4R50fejBpW2-0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJeWjki1jDRT4Rt8jQgcCAUrg": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ973oXfTDRT4R9kfkVCVqrcI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJOXP1rD7bRT4R5NvSCoXZG7A": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJSbb6-SLaRT4R-baPkYzIvtw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXQ8iwrjERT4RNoyT5R3Q7HI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ_UK1UdXbRT4RIhFOXMA7MF8": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJidAl-LvDRT4R_fvWn1U1wJg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJlzIc47jERT4Rp-i8VF9KrzA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJ01FJU4QxRD4RiOYQfhu_Kvg": {
+    "acc_parking": true
+  },
+  "ChIJ1bIXCADDRT4Rl5Ji6spICDI": {
+    "acc_restroom": true
+  },
+  "ChIJz3a0d8TERT4Rtuw7Jb1VqCs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJZTiP5FYlRD4R0Kd1qDb4L04": {
+    "acc_restroom": true
+  },
+  "ChIJTatv3szFRT4RbxJN7BRJoKk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJg0U3DYXFRT4R-dIpU5crP9Y": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ-Vt26gzFRT4R3qYYfOq9C0c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJVVPiq-vDRT4RG0EhSAbqY3A": {
+    "acc_parking": true
+  },
+  "ChIJHVQKXHPDRT4RH-HpUO3ScXk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ2RI9QuQxRD4RtdKKepuPu1I": {
+    "acc_parking": true
+  },
+  "ChIJWUAflxXnRT4R02WdTU6Qu5Q": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJpwE5-H_5RT4Rb7gGCKTcgHk": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJjel_kjPFRT4RMscno5nxIho": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJdUv9OKnNRT4R0KWm24-p9VU": {
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJC5O5Sj3aRT4RUTYJT1z94aI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ1SQgMc_FRT4RwN5t_57NBZI": {
+    "acc_restroom": true
+  },
+  "ChIJya863-nERT4RR8V8XxfyInI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJB1H7AGbFRT4RCQshxA6d01A": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJB7cR173FRT4Rzg2aDS2gFhE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJV1QNshDDRT4RSoJX47Eo9VI": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ85-hq63DRT4RTj5t9XN7QEA": {
+    "acc_parking": true
+  },
+  "ChIJUcByACrNRT4RCdwlUMhmGNs": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ1d2rWQgxRD4Rd5scdIUNsAg": {
+    "addr_area_original": "مسيعيد",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJQQoaqKwxRD4R8Rry3Y1UJMQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJHdxg4mMtRD4RCm5cDVuj2AM": {
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJZdbyknLFRT4RsC1aL9Z7QaM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJw5l-eOzDRT4R9FByJYdnluk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJvfT1gzzaRT4ROS-gYVznng4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJibZ6fMYtRD4R2czTUVKWbhg": {
+    "addr_area_original": "بركة العوامر‎",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJOXmGiHPDRT4RQ3rDQxVY2cA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ025w2_LLRT4RbBH4wuXpaQU": {
+    "acc_seating": true
+  },
+  "ChIJoYIWhKfFRT4RZeL0Gfp_2bk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJuVKqSbDbRT4RVwv-t2wQ1nU": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJU3R7cavjRT4RFFPx3F1luE4": {
+    "acc_restroom": true
+  },
+  "ChIJR3x4rm3DRT4RwQK58Zrg-MY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJBR8ggFvDRT4RN3AqHG4dh78": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ9aoMkzzaRT4R_78cKq21-J8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJxQX4N6TDRT4R6yf6CfqoKPE": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJa50-FyP4RT4R9zzn6IzHThs": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJfdewYTvaRT4RitGTmcCEFoc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJI4-LuX4tRD4R2Fw7AGgC7iE": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "addr_area_original": "بركة العوامر‎",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ2wqHF1_bRT4RYAxp0SbzpN0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXbD8fobjRT4RkRz1-raSgXw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJcxV-UzrlRT4RDBs_AxAvkmE": {
+    "acc_parking": true
+  },
+  "ChIJq3uHa7XaRT4RaXM-5BJpZ7c": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJu8-D-vrdRT4RfX95EcMPU7I": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJr_5p_lgxRD4RTe_jTFEXOLk": {
+    "acc_parking": true
+  },
+  "ChIJH5XCUBfFRT4RHPBiNyjkOfk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJIcTURGnFRT4RrGQWGTkoVzg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJWyEhQrjERT4RO4CRgY2wXEQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ5XPCgODNRT4RGlvw56Iccko": {
+    "acc_restroom": true
+  },
+  "ChIJP7p5nj7FRT4Rm4UewJTGmrE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXSxRyIHhRT4RSSWNEZ8aDn0": {
+    "acc_restroom": true
+  },
+  "ChIJDyR76nLDRT4RGbBKfUm8eNQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJM0rhPCnDRT4R3FZNvhJrRZc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJr3gfIq4xRD4R16_SKnrAkrg": {
+    "acc_restroom": true
+  },
+  "ChIJWY9gkTzaRT4RR7ADhPo6U14": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJx7BieXjMRT4RvBLHW8_hNpA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJDb9dWJvFRT4RYpCXS3yik00": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJ4cw9GKbDRT4R7XanemAXI4E": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ5ysXZG_DRT4R3HxlCayIhiw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJH-6t4T7FRT4RXc4s2yBBhZY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJCRkEkAvFRT4RUBvilNOKpkI": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJfwfqZvbFRT4RluP0IPyvRmw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJdUTruDDDRT4RZtWPKvbBoXM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJXwDr8yw7RD4RZfipNxNiEpk": {
+    "acc_parking": true
+  },
+  "ChIJcUj9dQDhRT4RB3fPpgX_9lM": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJL4JoSev3RT4RpLjomHjDBrs": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJE3-VPEvFRT4RIkFNNPG_SmQ": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJ1_eJNy7DRT4R_pc59Pt162U": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ8bkxvknDRT4RU3Y6kn1BEyE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJdVE2CaHDRT4R1kTRzVQkhwg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJpTSswCvFRT4RKuzZqLnZlcs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJr2__1Qb5RT4RlfYK1_bV0xQ": {
+    "acc_restroom": true
+  },
+  "ChIJk9wUzQ3DRT4R8LYmYF8y8U0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJb5Q-HxnnRT4RVHmb0Xi2PXk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJ2U5JdjktRD4Rf6aMAqMe8EA": {
+    "acc_restroom": true
+  },
+  "ChIJx_j5Jxj9RT4Rx4Pelg78MUs": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJd-ctOZfDRT4RIBKRXO8t4Uc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJTYsv3xXnRT4RpW2wN35Tt84": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJyTauKQbLRT4RU5sCB7nAvtE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJaQ9NTAPnRT4Rlvd3Gvy3aVI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJvWXzzRHFRT4RigKKnSlEIA4": {
+    "acc_parking": true,
+    "acc_seating": true
+  },
+  "ChIJ9Q3HzAHDRT4RQNh8BUbCTfc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ7zdTgnnNRT4RanrpDPbf5Wk": {
+    "acc_restroom": true,
+    "addr_area_original": "الوكرة",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJYUlsqkXFRT4Rjf0T7aJIGIY": {
+    "derived_fields": [
+      "serves_coffee"
+    ]
+  },
+  "ChIJXW6zgLzDRT4Ry3CT-18Tzco": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "good_for_watching_sports"
+    ]
+  },
+  "ChIJtXBHAQDDRT4RutGCvg1agi4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJAUrInHPFRT4R9xrh0oTzT9U": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJHaWZvKwxRD4RbQCivkKG3DI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJBaKrjjzaRT4Ru-jRuYXefxg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJd1F5u-PDRT4RGjQaC1FNbfE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJNa05PCLRRT4R6gm68XEWWgs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJldCSsywzRD4RU4MuFnkDmbs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ80wz_KwxRD4R43FASX2uzkU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJBeXdtgjFRT4RBYGsBAIhVr0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJA-Et7zjDRT4RPswxhpES6sk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJG9jpn3PDRT4RBX4XU5SiohE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJi10YMXTFRT4RjfACcot7-1U": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJO0hsQWgtRD4Rq5pJBS1xwq0": {
+    "acc_parking": true,
+    "addr_area_original": "بركة العوامر‎",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJvdGXDgDFRT4RT_iAPVFBddQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJzxTTV9PDRT4RoL4yTTZX3zQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJV6azurD5RT4R-PSSv_KoqBs": {
+    "acc_restroom": true
+  },
+  "ChIJT5CfnnPDRT4RMi0EFPtFGjs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJncIl1TjDRT4Rn1B6rrqIjLU": {
+    "acc_restroom": true
+  },
+  "ChIJ_cy_vlvFRT4RgEBOU7T1uI0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJKxbvNKsxRD4Rx4OiTaY_JFs": {
+    "acc_parking": true
+  },
+  "ChIJ2yvbZwDDRT4RTO5Tq1bvIDM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJxSiZa5r5RT4RcZbHiBiO3sg": {
+    "acc_restroom": true
+  },
+  "ChIJE6lqievERT4RhIxUznWxn38": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJeStC1-nERT4R4pcFXY31V7M": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ1ReXkfLNRT4Rp2caceUmzDA": {
+    "acc_entrance": true
+  },
+  "ChIJKQP3QA3FRT4REiFkjZKeirE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJIbT15LfbRT4R0f959enIoDQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJs6KmbhTDRT4RxF2wlJbMXzM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJa50WHgDFRT4RBlBUfUZy-sc": {
+    "acc_restroom": true
+  },
+  "ChIJGZr2IsjDRT4Re6kZoxKTv7s": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJ9wbMjbLFRT4RTrmtCgdcXnA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJC6Ra1CLaRT4RBd1b-mwKiBs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJlwFLizzaRT4RsTg2Hh02qU8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJtyLUVqsxRD4Rq1QGKtWOtMk": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJaUFJsgrDRT4R2_ZvaKuTx-4": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJp4wRR7vFRT4RbpbOEV6IxUY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJoaWDpbTFRT4R4-Wa9EA3ns0": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJh3ZR123DRT4Rgk8hVv6yo4w": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJ-S9MCHvdRT4RGByiUxBfYd8": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJTTX327fgRT4R9E5gfS2SqjU": {
+    "acc_restroom": true
+  },
+  "ChIJEa_AiVTDRT4RDF1lFtVq8IA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJhe3AsI_FRT4RDVfZKpfwzIE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJmwuFv13DRT4RlWDf4d3hxHQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJocotg5PDRT4Rzwe1oQ1KW5U": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ26N5dJvFRT4RDkU1PLXbdnc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ5yJnbIglRD4R2O6uPZoDZRE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJy6AtDW7FRT4Rp7lXy6tcWNs": {
+    "acc_seating": true
+  },
+  "ChIJc9QWI8vbRT4R1mi5GDrc5sU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJubj83O7FRT4RenC97qkQftw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJA48_BnUxRD4RshQfq3Ug_tQ": {
+    "acc_parking": true
+  },
+  "ChIJ4_cRhanZRT4R33lUTQXwGOM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJtyjO_j7FRT4R0n-uDj4_79g": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ80wz_KwxRD4Rf1cnjNj3l88": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJuY5hBgDFRT4RM-O5pu4veM0": {
+    "acc_parking": true
+  },
+  "ChIJGRvcD5XERT4RYcFUtP33hxo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJWwSTUhLfRT4RTqEg1tk5nAo": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJLcjAhZrDRT4RA529XitMd-k": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJW-Qahq7gRT4R1_OuJarXWNQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJzY-3FJLhRT4RHSV2r27sPvw": {
+    "addr_area_original": "أم صلال",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJMUG7m2XDRT4RFhpyXcvyoN0": {
+    "acc_seating": true
+  },
+  "ChIJQV_VQQDbRT4Rk2hI51jn5XE": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJ3YpE9bXDRT4RWNbXs8fw7rQ": {
+    "acc_parking": true
+  },
+  "ChIJq7oMVzTbRT4Rld3fdncAT0Q": {
+    "acc_parking": true
+  },
+  "ChIJ0xrC2B35RT4Rl7R-coerGG8": {
+    "acc_seating": true,
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJKQjNOxzFRT4Rq1JjkOZFPUY": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJMWPDFAAxRD4Rl-VH5OPTnJg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJndsDAz_FRT4RCNf0YQxX7NU": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJSz_K5LvERT4Rx-mU05wm9bE": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJRQ_WVQDNRT4RYYGttFlFod4": {
+    "acc_restroom": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJA0BCPJ3bRT4R1uftYk2-8jY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJT_nUbPXDRT4ROVYB2WGHQxs": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJv83qI2v5RT4Rh2NbxaQJhHw": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJjRjrfSbnRT4RX55O0AxD9x8": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJaX0JOu0tRD4RkGyVO3f0scg": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJMaPHVosxRD4RixW-4rSOkWM": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJvfTWqrb5RT4Rs174hJIUMYU": {
+    "addr_area_original": "الخور",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJH_b0BKnFRT4RVVD99OmMwUI": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJBVKWB5_FRT4Rgeapz5NIqII": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJ5ZAOQxDDRT4RYhGGAYVKtT0": {
+    "acc_parking": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJt6hgLgfFRT4Rmq3ZV0i4Fm4": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJW5BuUo47RD4R2osTHvbdza0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "addr_area_original": "مسيعيد",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJMzg2VtHFRT4RsvtDFmyK9Nc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJzRoY7obFRT4RNr4C3DIpFyM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJDRvjTjrDRT4RUemIX_JK6Z0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "addr_area_original": "لوسيل",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJYWG1u6wxRD4RPpW2wtj7g5U": {
+    "addr_area_original": "مسيعيد",
+    "derived_fields": [
+      "addr_area"
+    ]
+  },
+  "ChIJPxdqQ8ncRT4R_GXWok9tZAc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJmcvOMLnFRT4RCiMgoNvGVNY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJE-oioajFRT4R7k7x331pzYg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJn-PTwQ7DRT4R-SDkm_awniY": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJvahcy1jDRT4RizdBqbjuSq8": {
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJsxzl5D7FRT4RQhr0EJxcCE8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJTZQ4bsfbRT4RmacCxLLc8O8": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ3-LIq5TERT4RKQablJ5MBhs": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJIdbpQZTFRT4R80s7zp4moO4": {
+    "acc_parking": true,
+    "acc_restroom": true
+  },
+  "ChIJx0l138LFRT4RhqnrYUfmLdA": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJbfJANasxRD4ReVnYB96rL-s": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJDWk-tiPDRT4RcRXKrQ3bvLg": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJ5Q73LcDDRT4R42pINVNLa0Q": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJ7yusqBjaRT4RVdGCdgD4WK0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJj3NOYxDDRT4Rb642oWOkuas": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJYemLy6zFRT4RkDbD4ITAt8U": {
+    "acc_parking": true,
+    "acc_entrance": true
+  },
+  "ChIJsWvla0zbRT4RW07kwEV5jCc": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true
+  },
+  "ChIJn2Dt1-_FRT4RWhozvbDc_hY": {
+    "acc_parking": true
+  },
+  "ChIJQagHvDzaRT4R9l2udnWN9hk": {
+    "acc_parking": true,
+    "acc_seating": true
+  },
+  "ChIJXaSpdSXbRT4RpENTNCf0KHs": {
+    "acc_parking": true,
+    "acc_seating": true
+  },
+  "ChIJH1P-XynFRT4RZ10JVeBGreM": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJVehymwLFRT4RQdOZMOfYpg0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true
+  },
+  "ChIJMwCQ4T7FRT4RQ1HB__v3PCg": {
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJZ4FAVlHnRT4RDbrEpyibe_0": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true
+  },
+  "ChIJVWvPeCLFRT4R0TCunGa5dQg": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJgR_DAwDbRT4RM_3X0IzxiW4": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJszgqSJ_DRT4Rc3gbrxJ6qUE": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJsznKJwDfRT4R29ySDxZdrTc": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJC_3eLADbRT4RRV-SZAZMD-E": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJqa7VG6vgRT4R-bc5ejTxH7I": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJ7YMvV6sxRD4Rsodl8QEbkko": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJtQwjAfrnRT4RMUZ1rERTrPw": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_restroom": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJOa0h3Z_5RT4RPJdzIzY5gks": {
+    "derived_fields": [
+      "name_ar"
+    ]
+  },
+  "ChIJWwY2gu_hRT4RHvcyxUUO2FQ": {
+    "acc_parking": true,
+    "acc_entrance": true,
+    "acc_seating": true,
+    "derived_fields": [
+      "name_ar"
+    ]
+  }
+}

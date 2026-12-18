@@ -1,0 +1,87 @@
+{
+  "rows": 1378,
+  "canonical_fields": 50,
+  "unique_ids": 1378,
+  "key_order_ok": true,
+  "addr_area_arabic_mapped": {
+    "Lusail": 11,
+    "Al Wakrah": 9,
+    "Al Rayyan": 2,
+    "Al Khor": 13,
+    "Umm Salal": 10,
+    "Katara": 1,
+    "Mesaieed": 3,
+    "Barkat Al Awamer": 3
+  },
+  "addr_area_arabic_remaining": 0,
+  "fill": {
+    "identity": {
+      "rowIndex": 1378,
+      "id": 1378,
+      "restaurantName": 1378,
+      "name_en": 1378,
+      "name_ar": 109
+    },
+    "category": {
+      "primary_type": 1378,
+      "types": 1378
+    },
+    "location": {
+      "formatted_address": 1378,
+      "addr_building": 224,
+      "addr_street": 679,
+      "addr_zone": 49,
+      "addr_area": 1373,
+      "lat": 1378,
+      "lng": 1378,
+      "google_maps_url": 1378
+    },
+    "contact": {
+      "phone": 1328,
+      "phone_intl": 1328,
+      "website": 729
+    },
+    "google_profile": {
+      "rating": 1373,
+      "user_rating_count": 1373,
+      "price_level": 649,
+      "price_band": 649,
+      "price_range": 649,
+      "hours": 1335,
+      "business_status": 1378
+    },
+    "amenities_boolean": {
+      "outdoor_seating": 486,
+      "takeout": 669,
+      "delivery": 583,
+      "dine_in": 658,
+      "curbside_pickup": 298,
+      "allows_dogs": 404,
+      "good_for_children": 592,
+      "good_for_groups": 663,
+      "good_for_watching_sports": 279,
+      "menu_for_children": 277,
+      "restroom": 555,
+      "serves_beer": 545,
+      "serves_cocktails": 589,
+      "serves_coffee": 535,
+      "serves_dessert": 575,
+      "serves_vegetarian": 276,
+      "serves_wine": 560
+    },
+    "amenities_string": {
+      "parking": 723,
+      "payment": 716,
+      "accessibility": 530
+    },
+    "delivery": {
+      "delivery_platforms": 1378,
+      "delivery_platforms_urls": 18
+    },
+    "talabat": {
+      "talabat_rating": 0,
+      "talabat_review_count": 0,
+      "talabat_source_url": 18
+    }
+  }
+}
