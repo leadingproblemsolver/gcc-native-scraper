@@ -1,0 +1,9 @@
+[35mscripts/enrich_amenities.py[m[36m:[m[32m335[m[36m:[mO_BASE = [1;31mos.environ[m.get("OUTSCRAPER_BASE", "https://api.outscraper.cloud")
+[35mscripts/enrich_amenities.py[m[36m:[m[32m650[m[36m:[m            key = [1;31mos.environ[m.get("GOOGLE_PLACES_API_KEY")
+[35mscripts/enrich_amenities.py[m[36m:[m[32m681[m[36m:[m        key = [1;31mos.environ[m.get("OUTSCRAPER_API_KEY")
+[35mscripts/outscraper_batch.py[m[36m:[m[32m53[m[36m:[m    api_key = [1;31mos.environ[m.get("OUTSCRAPER_API_KEY")
+[35mscripts/talabat_scraper.py[m[36m:[m[32m192[m[36m:[m    token = [1;31mos.environ[m.get("APIFY_TOKEN")
+[35mscripts/test_enrich_amenities.py[m[36m:[m[32m91[m[36m:[m            with patch.dict([1;31mos.environ[m, {"GOOGLE_PLACES_API_KEY": "test-google-key"}, clear=True):
+[35mscripts/test_enrich_amenities.py[m[36m:[m[32m119[m[36m:[m            with patch.dict([1;31mos.environ[m, {
+[35mscripts/test_enrich_amenities.py[m[36m:[m[32m151[m[36m:[m            with patch.dict([1;31mos.environ[m, env or {"GOOGLE_PLACES_API_KEY": "k"}, clear=True):
+[35mscripts/test_enrich_amenities.py[m[36m:[m[32m197[m[36m:[m            with patch.dict([1;31mos.environ[m, {"GOOGLE_PLACES_API_KEY": "k"}, clear=True):

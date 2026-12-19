@@ -4,6 +4,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from pydantic import BaseModel, Field, TypeAdapter, ValidationError, field_validator
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # --- SCHEMA ---
 class PlaceUpdate(BaseModel):

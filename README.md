@@ -10,8 +10,8 @@ Set `SERPER_API_KEY` in the Vercel project to use the in-app generator (up to 5,
 ```bash
 python -m pip install -r requirements.txt
 python scripts/validate_restaurants.py output/qatar-restaurants-1000.json
-export GOOGLE_PLACES_API_KEY=...
-python scripts/enrich_amenities.py --input output/qatar-restaurants-1000.json --pilot 25
+Set-Path GOOGLE_PLACES_API_KEY=AIzaSyB76O6U_Dwuy646deVef7gw5RpeNETY5Xo
+python scripts/enrich_amenities.py --input output/qatar-restaurants-1000.json --pilot 3000
 python scripts/validate_restaurants.py output/qatar-restaurants-1000.enriched.json
 ```
 
